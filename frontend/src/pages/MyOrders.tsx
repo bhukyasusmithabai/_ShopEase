@@ -24,7 +24,7 @@ function MyOrders() {
   useEffect(() => {
     const token = localStorage.getItem("token");
 
-    fetch("http://localhost:8080/api/orders", {
+    fetch("https://shopease-backend-1ois.onrender.com/api/orders", {
       headers: {
         Authorization: `Bearer ${token}`,
       },

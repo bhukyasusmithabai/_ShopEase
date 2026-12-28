@@ -16,7 +16,7 @@ function ProductDetails() {
     async function loadProduct() {
       try {
         const response = await fetch(
-          `http://localhost:8080/api/products/${id}`
+          `https://shopease-backend-1ois.onrender.com/api/products/${id}`
         );
 
         if (!response.ok) {

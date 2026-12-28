@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./Admin.css";
 
-const API = "http://localhost:8080";
+const API = "https://shopease-backend-1ois.onrender.com";
 
 type Product = {
   id: number;

@@ -20,7 +20,7 @@ function Register() {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/api/auth/register",
+        "https://shopease-backend-1ois.onrender.com/api/auth/register",
         {
           method: "POST",
           headers: {

@@ -52,7 +52,7 @@ function Checkout() {
       setIsSubmitting(true);
       setMessage("");
 
-      const response = await fetch("http://localhost:8080/api/orders", {
+      const response = await fetch("https://shopease-backend-1ois.onrender.com/api/orders", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

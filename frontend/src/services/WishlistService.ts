@@ -1,7 +1,7 @@
 
 import type { Product } from "../types/Product";
 
-const API_URL = "http://localhost:8080/api/wishlist";
+const API_URL = "https://shopease-backend-1ois.onrender.com/api/wishlist";
 
 // Share one request between all product cards.
 let wishlistPromise: Promise<Product[]> | null = null;

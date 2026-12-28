@@ -1,7 +1,7 @@
 
 import type { Product } from "../types/Product";
 
-const API_URL = "http://localhost:8080/api/products";
+const API_URL = "https://shopease-backend-1ois.onrender.com/api/products";
 
 let cachedProducts: Product[] | null = null;
 let productsPromise: Promise<Product[]> | null = null;
