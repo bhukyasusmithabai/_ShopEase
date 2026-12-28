@@ -1,0 +1,152 @@
+/* =================================
+   ShopEase - Global Design System
+================================= */
+
+:root {
+  --color-primary: #5B3CC4;
+  --color-primary-hover: #492DAA;
+  --color-secondary: #EEE9FA;
+
+  --color-background: #F8F7FB;
+  --color-surface: #FFFFFF;
+
+  --color-text: #24212E;
+  --color-muted: #777383;
+
+  --color-success: #16845B;
+  --color-danger: #D14343;
+
+  --color-border: #E9E6F0;
+  --shadow-card: 0 4px 18px rgba(35, 25, 70, 0.06);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --container-width: 1200px;
+
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.15s ease,
+    opacity 0.2s ease;
+}
+
+/* Button hover feedback */
+button:not(:disabled):hover {
+  filter: brightness(0.96);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(91, 60, 196, 0.16);
+}
+
+/* Button click feedback */
+button:not(:disabled):active {
+  transform: translateY(1px) scale(0.97);
+  box-shadow: none;
+}
+
+/* Keyboard focus feedback */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(91, 60, 196, 0.3);
+  outline-offset: 3px;
+}
+
+/* Disabled button feedback */
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  transform: none;
+  box-shadow: none;
+  filter: none;
+}
+
+/* Link feedback */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+/* Smooth input focus */
+input,
+textarea,
+select {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(91, 60, 196, 0.1);
+  outline: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Common container */
+.container {
+  width: min(100% - 32px, var(--container-width));
+  margin-inline: auto;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
